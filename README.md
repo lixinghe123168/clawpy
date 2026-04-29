@@ -1,10 +1,10 @@
-# wxclaw
+# clawpy
 
 **纯 Python 实现的微信 iLink Bot SDK** — 无需安装 OpenClaw，无需依赖 Node.js/TypeScript 环境，直接在 Python 代码中连接微信官方 iLink Bot 协议，自主开发微信机器人。
 
-基于腾讯 iLink Bot 底层协议完全自主实现，提供消息收发、多媒体上传、会话管理等功能。你只需要 `pip install wxclaw` 就能开始开发，不需要任何第三方平台或运行时。
+基于腾讯 iLink Bot 底层协议完全自主实现，提供消息收发、多媒体上传、会话管理等功能。不需要任何第三方平台或运行时。
 
-## 为什么选择 wxclaw？
+## 为什么选择 clawpy？
 
 - **纯 Python 实现** — 不需要 OpenClaw、不需要 Node.js、不需要 TypeScript 编译
 - **开箱即用** — `pip install` 即可，无需配置复杂环境
@@ -151,7 +151,7 @@ await bot.reply_video_from_file(
 ### 最简示例
 
 ```python
-from wxclaw import WxClawBot
+from clawpy import WxClawBot
 
 bot = WxClawBot()
 
