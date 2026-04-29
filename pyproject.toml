@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wxclaw"
+version = "1.0.0"
+description = "纯 Python 实现的微信 iLink Bot SDK - 无需 OpenClaw，直接在 Python 中连接微信官方 iLink Bot 协议"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "wxclaw team"}
+]
+keywords = ["wechat", "weixin", "bot", "ilink", "robot", "sdk"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Communications :: Chat",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.9.0",
+    "cryptography>=41.0.0",
+]
+
+[project.optional-dependencies]
+voice = [
+    "silk-python>=0.2.8",
+    "pydub>=0.25.0",
+]
+
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.23",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-repo/wxclaw"
+Issues = "https://github.com/your-repo/wxclaw/issues"
+
+[tool.setuptools.packages.find]
+include = ["wxclaw*"]
+
+[tool.setuptools.package-data]
+wxclaw = ["py.typed"]
